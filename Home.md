@@ -1,0 +1,1 @@
+Juncture implements connectivity to various trading venues on the JVM.
